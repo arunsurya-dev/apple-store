@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>contact page</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+     <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">Apple Store</a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMenu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarMenu"></div>
+        <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="product.html">Product</a></li>
+            <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+            <li class="nav-item"><a class="nav-link" href="cart.html">Cart</a></li>
+            <li class="nav-item"><a class="nav-link" href="login.html">Login</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <main class="container flex-grow-1 py-5">
+    <div class="card contact-box shadow p-4 mx-auto">
+      <h2 class="text-center mb-4">Contact form</h2>
+      <form>
+        <label class="form-label" for="name">Name:</label>
+        <input type="text" class="form-control mb-3" id="name" placeholder="Enter name" required>
+
+        <label class="form-label" for="email">Email:</label>
+        <input type="email" class="form-control mb-3" id="email" placeholder="Enter email" required>
+
+        <label class="form-label" for="password">Password:</label>
+        <input type="password" class="form-control mb-3" id="password" placeholder="Enter password" required>
+
+        <div class="form-check mb-3">
+          <input type="checkbox" class="form-check-input" id="remember">
+          <label class="form-check-label" for="remember">Remember me</label>
+        </div>
+
+        <button type="submit" class="btn btn-primary w-100">Submit</button>
+      </form>
+    </div>
+  </main>
+
+<footer class="bg-dark text-white pt-5 pb-3">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-12 col-md-4">
+        <h5 class="fw-bold">Apple</h5>
+        <p class="text-white-50">We create innovative digital solutions that help businesses grow.</p>
+      </div>
+
+      <div class="col-6 col-md-4">
+        <h5 class="fw-bold">Quick Links</h5>
+        <ul class="list-unstyled">
+          <li class="mb-1"><a href="index.html" class="link-light text-decoration-none">Home</a></li>
+          <li class="mb-1"><a href="about.html" class="link-light text-decoration-none">About</a></li>
+          <li class="mb-1"><a href="contact.html" class="link-light text-decoration-none">Contact</a></li>
+          <li class="mb-1"><a href="login.html" class="link-light text-decoration-none">Login</a></li>
+        </ul>
+      </div>
+
+      <div class="col-6 col-md-4">
+        <h5 class="fw-bold">Contact Us</h5>
+        <p class="mb-1 text-break">Email: <a href="mailto:info@example.com" class="link-light text-decoration-none">info@example.com</a></p>
+        <p class="mb-1">Mobile: <a href="tel:0008000401966" class="link-light text-decoration-none">000800 040 1966</a></p>
+      </div>
+    </div>
+
+    <hr class="border-light">
+    <p class="text-center text-white-50 mb-0">&copy; 2026 Apple. All rights reserved.</p>
+  </div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+</body>
+</html>
